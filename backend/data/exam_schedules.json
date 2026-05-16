@@ -1,0 +1,98 @@
+[
+  {
+    "id": "EX001",
+    "subject": "Data Structures & Algorithms",
+    "code": "CS201",
+    "department": "Computer Science",
+    "date": "2026-05-10",
+    "time": "09:00 AM - 12:00 PM",
+    "venue": "Examination Hall A",
+    "semester": 4,
+    "type": "End Semester",
+    "syllabus_units": ["Arrays & Linked Lists", "Trees & Graphs", "Sorting & Searching", "Dynamic Programming", "Hashing"]
+  },
+  {
+    "id": "EX002",
+    "subject": "Operating Systems",
+    "code": "CS202",
+    "department": "Computer Science",
+    "date": "2026-05-13",
+    "time": "09:00 AM - 12:00 PM",
+    "venue": "Examination Hall B",
+    "semester": 4,
+    "type": "End Semester",
+    "syllabus_units": ["Process Management", "Memory Management", "File Systems", "Deadlocks", "CPU Scheduling"]
+  },
+  {
+    "id": "EX003",
+    "subject": "Database Management Systems",
+    "code": "CS203",
+    "department": "Computer Science",
+    "date": "2026-05-16",
+    "time": "02:00 PM - 05:00 PM",
+    "venue": "Examination Hall A",
+    "semester": 4,
+    "type": "End Semester",
+    "syllabus_units": ["ER Model", "Normalization", "SQL", "Transactions", "Indexing"]
+  },
+  {
+    "id": "EX004",
+    "subject": "Computer Networks",
+    "code": "CS204",
+    "department": "Computer Science",
+    "date": "2026-05-19",
+    "time": "09:00 AM - 12:00 PM",
+    "venue": "Examination Hall C",
+    "semester": 4,
+    "type": "End Semester",
+    "syllabus_units": ["OSI Model", "TCP/IP", "Routing", "Network Security", "Application Layer"]
+  },
+  {
+    "id": "EX005",
+    "subject": "Mathematics III",
+    "code": "MA201",
+    "department": "Mathematics",
+    "date": "2026-05-22",
+    "time": "09:00 AM - 12:00 PM",
+    "venue": "Examination Hall D",
+    "semester": 4,
+    "type": "End Semester",
+    "syllabus_units": ["Probability", "Statistics", "Linear Algebra", "Numerical Methods", "Complex Analysis"]
+  },
+  {
+    "id": "EX006",
+    "subject": "Machine Learning",
+    "code": "CS301",
+    "department": "Computer Science",
+    "date": "2026-05-12",
+    "time": "02:00 PM - 05:00 PM",
+    "venue": "Examination Hall B",
+    "semester": 6,
+    "type": "End Semester",
+    "syllabus_units": ["Supervised Learning", "Unsupervised Learning", "Neural Networks", "SVM", "Ensemble Methods"]
+  },
+  {
+    "id": "EX007",
+    "subject": "Software Engineering",
+    "code": "CS205",
+    "department": "Computer Science",
+    "date": "2026-05-21",
+    "time": "09:00 AM - 12:00 PM",
+    "venue": "Examination Hall A",
+    "semester": 4,
+    "type": "End Semester",
+    "syllabus_units": ["SDLC Models", "Requirements Engineering", "Design Patterns", "Testing", "Agile Methodologies"]
+  },
+  {
+    "id": "EX008",
+    "subject": "Digital Signal Processing",
+    "code": "EC301",
+    "department": "Electronics",
+    "date": "2026-05-11",
+    "time": "09:00 AM - 12:00 PM",
+    "venue": "Examination Hall D",
+    "semester": 6,
+    "type": "End Semester",
+    "syllabus_units": ["Z-Transform", "DFT", "FFT", "Filter Design", "Multirate Processing"]
+  }
+]

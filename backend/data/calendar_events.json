@@ -1,0 +1,191 @@
+[
+  {
+    "id": "CAL001",
+    "title": "Commencement of Module-1 (II Sem)",
+    "date": "2025-12-22",
+    "end_date": null,
+    "type": "academic",
+    "color": "#667eea",
+    "description": "Start of the second semester for 2nd, 3rd, and 4th year B.Tech students."
+  },
+  {
+    "id": "CAL002",
+    "title": "Christmas Holiday",
+    "date": "2025-12-25",
+    "end_date": null,
+    "type": "holiday",
+    "color": "#f093fb",
+    "description": "Christmas holiday break."
+  },
+  {
+    "id": "CAL003",
+    "title": "Pongal Holidays",
+    "date": "2026-01-14",
+    "end_date": "2026-01-17",
+    "type": "holiday",
+    "color": "#f093fb",
+    "description": "Bhogi, Pongal, and Kanuma festival holidays."
+  },
+  {
+    "id": "CAL004",
+    "title": "M1 Pre-Target 1",
+    "date": "2026-01-20",
+    "end_date": "2026-01-21",
+    "type": "examination",
+    "color": "#feca57",
+    "description": "Module-1 Pre-Target 1 assessments."
+  },
+  {
+    "id": "CAL005",
+    "title": "Republic Day",
+    "date": "2026-01-26",
+    "end_date": null,
+    "type": "holiday",
+    "color": "#f093fb",
+    "description": "National holiday - Republic Day."
+  },
+  {
+    "id": "CAL006",
+    "title": "M1 Target 1",
+    "date": "2026-02-11",
+    "end_date": "2026-02-13",
+    "type": "examination",
+    "color": "#f5576c",
+    "description": "Module-1 Target 1 assessments."
+  },
+  {
+    "id": "CAL007",
+    "title": "Mahashivaratri",
+    "date": "2026-02-15",
+    "end_date": null,
+    "type": "holiday",
+    "color": "#f093fb",
+    "description": "Mahashivaratri festival holiday."
+  },
+  {
+    "id": "CAL008",
+    "title": "M1 Target 3 & 4",
+    "date": "2026-02-25",
+    "end_date": "2026-03-02",
+    "type": "examination",
+    "color": "#f5576c",
+    "description": "Module-1 Target 3 and Target 4 assessments."
+  },
+  {
+    "id": "CAL009",
+    "title": "Holi Holiday",
+    "date": "2026-03-03",
+    "end_date": null,
+    "type": "holiday",
+    "color": "#f093fb",
+    "description": "Holi festival holiday."
+  },
+  {
+    "id": "CAL010",
+    "title": "Commencement of Module-2",
+    "date": "2026-03-04",
+    "end_date": null,
+    "type": "academic",
+    "color": "#667eea",
+    "description": "Start of Module-2 for the second semester."
+  },
+  {
+    "id": "CAL011",
+    "title": "Ugadi & Ramzan Holidays",
+    "date": "2026-03-19",
+    "end_date": "2026-03-21",
+    "type": "holiday",
+    "color": "#f093fb",
+    "description": "Ugadi, Ramzan, and additional holidays."
+  },
+  {
+    "id": "CAL012",
+    "title": "M2 Pre-Target 1",
+    "date": "2026-03-25",
+    "end_date": "2026-03-26",
+    "type": "examination",
+    "color": "#feca57",
+    "description": "Module-2 Pre-Target 1 assessments."
+  },
+  {
+    "id": "CAL013",
+    "title": "Srirama Navami",
+    "date": "2026-03-27",
+    "end_date": null,
+    "type": "holiday",
+    "color": "#f093fb",
+    "description": "Srirama Navami festival holiday."
+  },
+  {
+    "id": "CAL014",
+    "title": "Good Friday",
+    "date": "2026-04-03",
+    "end_date": null,
+    "type": "holiday",
+    "color": "#f093fb",
+    "description": "Good Friday holiday."
+  },
+  {
+    "id": "CAL015",
+    "title": "Babu Jagjivanram Jayanthi",
+    "date": "2026-04-05",
+    "end_date": null,
+    "type": "holiday",
+    "color": "#f093fb",
+    "description": "Public holiday."
+  },
+  {
+    "id": "CAL016",
+    "title": "M2 Target 1",
+    "date": "2026-04-11",
+    "end_date": "2026-04-15",
+    "type": "examination",
+    "color": "#f5576c",
+    "description": "Module-2 Target 1 assessments."
+  },
+  {
+    "id": "CAL017",
+    "title": "Ambedkar Jayanthi",
+    "date": "2026-04-14",
+    "end_date": null,
+    "type": "holiday",
+    "color": "#f093fb",
+    "description": "Public holiday."
+  },
+  {
+    "id": "CAL018",
+    "title": "M2 Target 3 & 4",
+    "date": "2026-04-27",
+    "end_date": "2026-05-01",
+    "type": "examination",
+    "color": "#f5576c",
+    "description": "Module-2 Target 3 and Target 4 assessments."
+  },
+  {
+    "id": "CAL019",
+    "title": "Preparation & Summative Assessment (P-Based)",
+    "date": "2026-05-02",
+    "end_date": "2026-05-08",
+    "type": "examination",
+    "color": "#feca57",
+    "description": "Preparation period and P-Based summative assessments."
+  },
+  {
+    "id": "CAL020",
+    "title": "Summative Assessment (L-Based)",
+    "date": "2026-05-09",
+    "end_date": "2026-05-23",
+    "type": "examination",
+    "color": "#f5576c",
+    "description": "L-Based summative examination period."
+  },
+  {
+    "id": "CAL021",
+    "title": "Bakrid",
+    "date": "2026-05-27",
+    "end_date": null,
+    "type": "holiday",
+    "color": "#f093fb",
+    "description": "Bakrid festival holiday."
+  }
+]

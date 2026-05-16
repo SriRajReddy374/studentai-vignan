@@ -1,0 +1,90 @@
+[
+  {
+    "id": "EXAM001",
+    "subject": "Machine Learning",
+    "code": "AI301",
+    "date": "2026-05-12",
+    "time": "02:00 PM - 05:00 PM",
+    "venue": "Examination Hall B",
+    "semester": 6,
+    "exam_type": "End Semester",
+    "syllabus": ["Supervised Learning", "Unsupervised Learning", "Neural Networks", "SVM", "Ensemble Methods"]
+  },
+  {
+    "id": "EXAM002",
+    "subject": "Deep Learning",
+    "code": "AI302",
+    "date": "2026-05-15",
+    "time": "09:00 AM - 12:00 PM",
+    "venue": "Examination Hall A",
+    "semester": 6,
+    "exam_type": "End Semester",
+    "syllabus": ["CNNs", "RNNs", "GANs", "Transfer Learning", "Attention Mechanisms"]
+  },
+  {
+    "id": "EXAM003",
+    "subject": "Natural Language Processing",
+    "code": "AI303",
+    "date": "2026-05-18",
+    "time": "02:00 PM - 05:00 PM",
+    "venue": "Examination Hall C",
+    "semester": 6,
+    "exam_type": "End Semester",
+    "syllabus": ["Tokenization", "Word Embeddings", "Transformers", "Text Classification", "Seq2Seq Models"]
+  },
+  {
+    "id": "EXAM004",
+    "subject": "Computer Vision",
+    "code": "AI304",
+    "date": "2026-05-21",
+    "time": "09:00 AM - 12:00 PM",
+    "venue": "Examination Hall B",
+    "semester": 6,
+    "exam_type": "End Semester",
+    "syllabus": ["Image Processing", "Object Detection", "Image Segmentation", "Feature Extraction", "YOLO"]
+  },
+  {
+    "id": "EXAM005",
+    "subject": "Reinforcement Learning",
+    "code": "AI305",
+    "date": "2026-05-24",
+    "time": "02:00 PM - 05:00 PM",
+    "venue": "Examination Hall A",
+    "semester": 6,
+    "exam_type": "End Semester",
+    "syllabus": ["MDP", "Q-Learning", "Policy Gradient", "Actor-Critic", "Multi-Agent RL"]
+  },
+  {
+    "id": "EXAM006",
+    "subject": "Big Data Analytics",
+    "code": "AI306",
+    "date": "2026-05-27",
+    "time": "09:00 AM - 12:00 PM",
+    "venue": "Examination Hall D",
+    "semester": 6,
+    "exam_type": "End Semester",
+    "syllabus": ["Hadoop", "Spark", "MapReduce", "Data Warehousing", "Stream Processing"]
+  },
+  {
+    "id": "EXAM007",
+    "subject": "Data Structures & Algorithms",
+    "code": "AI201",
+    "date": "2026-05-05",
+    "time": "09:00 AM - 12:00 PM",
+    "venue": "Examination Hall A",
+    "semester": 4,
+    "exam_type": "End Semester",
+    "syllabus": ["Trees", "Graphs", "Dynamic Programming", "Sorting", "Hashing"]
+  },
+  {
+    "id": "EXAM008",
+    "subject": "Probability & Statistics",
+    "code": "MA201",
+    "date": "2026-05-08",
+    "time": "09:00 AM - 12:00 PM",
+    "venue": "Examination Hall D",
+    "semester": 4,
+    "exam_type": "End Semester",
+    "syllabus": ["Probability", "Distributions", "Bayesian Inference", "Hypothesis Testing", "Regression"]
+  }
+]

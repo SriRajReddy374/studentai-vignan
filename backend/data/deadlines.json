@@ -1,0 +1,50 @@
+[
+  {
+    "id": "DL001",
+    "title": "Module-2 Target 3 & 4 Exams",
+    "date": "2026-04-27",
+    "priority": "high",
+    "category": "examination",
+    "description": "Upcoming Module-2 assessments starting next week."
+  },
+  {
+    "id": "DL002",
+    "title": "Lab Record Submission",
+    "date": "2026-04-30",
+    "priority": "high",
+    "category": "submission",
+    "description": "Final submission of all lab records for Semester II."
+  },
+  {
+    "id": "DL003",
+    "title": "Semester II Course Feedback",
+    "date": "2026-05-02",
+    "priority": "medium",
+    "category": "academic",
+    "description": "Complete faculty feedback on the student portal."
+  },
+  {
+    "id": "DL004",
+    "title": "P-Based Summative Assessments",
+    "date": "2026-05-02",
+    "priority": "high",
+    "category": "examination",
+    "description": "Preparation and Practical-based assessments begin."
+  },
+  {
+    "id": "DL005",
+    "title": "L-Based Summative Exams",
+    "date": "2026-05-09",
+    "priority": "high",
+    "category": "examination",
+    "description": "Final theory examinations (Lecture-based) commence."
+  },
+  {
+    "id": "DL006",
+    "title": "Open Elective Registration (Sem III)",
+    "date": "2026-05-15",
+    "priority": "medium",
+    "category": "electives",
+    "description": "Registration for open electives for the next academic year."
+  }
+]

@@ -1,0 +1,94 @@
+[
+  {
+    "id": "POL001",
+    "title": "Attendance Policy",
+    "category": "attendance",
+    "summary": "Students must maintain a minimum of 75% attendance in each course to be eligible for end-semester examinations.",
+    "details": [
+      "Minimum 75% attendance is mandatory for all courses.",
+      "Students with attendance between 65%-74% may apply for condonation with a valid reason and supporting documents.",
+      "Attendance below 65% results in being debarred from the end-semester examination.",
+      "Medical leave requires a medical certificate submitted within 7 days of resuming classes.",
+      "Attendance is tracked through biometric/RFID systems and manual roll calls."
+    ],
+    "last_updated": "2026-01-15"
+  },
+  {
+    "id": "POL002",
+    "title": "Grading Policy",
+    "category": "grading",
+    "summary": "The university follows a 10-point CGPA grading system with continuous internal assessment and end-semester examinations.",
+    "details": [
+      "Grading Scale: S (10), A (9), B (8), C (7), D (6), E (5), F (0).",
+      "Internal Assessment: 40% (includes quizzes, assignments, mid-term exams).",
+      "End Semester Examination: 60%.",
+      "Minimum passing grade is 'E' (5 grade points) in each course.",
+      "Students scoring 'F' must re-register for the course in the next semester.",
+      "CGPA is calculated as the weighted average of grade points across all semesters.",
+      "Grace marks up to 5% may be awarded at the discretion of the examination committee."
+    ],
+    "last_updated": "2026-01-10"
+  },
+  {
+    "id": "POL003",
+    "title": "Academic Integrity Policy",
+    "category": "integrity",
+    "summary": "The university maintains strict policies against plagiarism, cheating, and all forms of academic dishonesty.",
+    "details": [
+      "All assignments must be original work. Plagiarism detection tools are used for verification.",
+      "First offense: Written warning and zero marks on the assignment.",
+      "Second offense: 'F' grade in the course and disciplinary hearing.",
+      "Third offense: Suspension for one semester.",
+      "Use of unauthorized materials during exams leads to immediate cancellation of the paper.",
+      "Self-plagiarism (resubmitting previous work) is also considered a violation.",
+      "Group projects must clearly indicate individual contributions."
+    ],
+    "last_updated": "2026-02-01"
+  },
+  {
+    "id": "POL004",
+    "title": "Leave & Absence Policy",
+    "category": "leave",
+    "summary": "Students may apply for leave through the student portal. Different types of leave have different approval processes.",
+    "details": [
+      "Casual Leave: Up to 3 days per semester, requires prior approval from class advisor.",
+      "Medical Leave: Requires medical certificate from a registered practitioner.",
+      "On-Duty Leave: For attending workshops, conferences, or inter-college events with prior approval.",
+      "Emergency Leave: Can be applied retroactively within 3 working days of return.",
+      "All leave applications must be submitted through the Student Portal.",
+      "Unapproved absences are counted against attendance."
+    ],
+    "last_updated": "2026-01-20"
+  },
+  {
+    "id": "POL005",
+    "title": "Elective Registration Policy",
+    "category": "electives",
+    "summary": "Students must register for electives during the designated registration window. Seats are allocated on a first-come, first-served basis.",
+    "details": [
+      "Registration window opens 2 weeks before the semester begins.",
+      "Students must meet all prerequisite requirements before registering.",
+      "Maximum 2 elective changes allowed within the first week of classes.",
+      "Electives with fewer than 15 registrations may be cancelled.",
+      "Cross-department electives require approval from both department heads.",
+      "Online electives have a separate registration process through the e-learning portal."
+    ],
+    "last_updated": "2026-02-15"
+  },
+  {
+    "id": "POL006",
+    "title": "Examination Rules",
+    "category": "examination",
+    "summary": "Rules and regulations for conduct during university examinations.",
+    "details": [
+      "Students must carry a valid university ID card to every examination.",
+      "Entry is not permitted after 30 minutes from the start of the exam.",
+      "Only blue or black ink pens are allowed for writing examinations.",
+      "Electronic devices (phones, smartwatches) must be switched off and deposited at the entrance.",
+      "Students may leave the examination hall only after 1 hour from the start.",
+      "Answer booklets must not be taken outside the examination hall.",
+      "Calculator usage is permitted only for designated subjects."
+    ],
+    "last_updated": "2026-03-01"
+  }
+]
